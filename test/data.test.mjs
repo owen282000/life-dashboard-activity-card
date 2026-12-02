@@ -259,6 +259,7 @@ test("formatting follows the language", () => {
   assert.equal(formatStreak(5, "en"), "5 days in a row");
   assert.equal(formatStreak(1, "nl"), "1 dag op rij");
   assert.equal(formatStreak(12, "de"), "12 Tage in Folge");
+  assert.equal(formatStreak(5, "hu"), "5 nap egymás után");
   assert.equal(formatStreak(366, "en", true), "366+ days in a row");
 });
 
@@ -270,7 +271,7 @@ test("localeSettings survives a language Intl does not know", () => {
 });
 
 test("every language has every string, with the same placeholders", () => {
-  assert.deepEqual(LANGUAGES, ["en", "nl", "de", "es", "fr", "it", "pt", "ja", "zh", "hi", "ar"]);
+  assert.deepEqual(LANGUAGES, ["en", "nl", "de", "es", "fr", "it", "pt", "ja", "zh", "hi", "ar", "hu"]);
   const source = readFileSync(new URL("../dist/life-dashboard-activity-card.js", import.meta.url), "utf8");
   const block = source.slice(source.indexOf("const STRINGS = {"), source.indexOf("export const LANGUAGES"));
   const keys = [...block.slice(0, block.indexOf("\n  nl: {")).matchAll(/^ {4}(\w+): /gm)].map((match) => match[1]);

@@ -57,7 +57,7 @@ The card also works without the app, with any steps sensor you have, from Fitbit
 - **Days in a row.** The streak of the goal in the chart, or of the days on which you reached every goal. A day that is still running does not break it: today counts once you get there.
 - **Goals you can change.** A number in the card, or an `input_number` helper, so a button, an automation or a slider on your dashboard can move the goal.
 - **Every day on demand.** Hover or tap a bar for its date and value. On a keyboard, focus the chart and use the arrow keys, Home and End. Screen readers get a table of the week.
-- **Your locale and theme.** English, Arabic, Chinese, Dutch, French, German, Hindi, Italian, Japanese, Portuguese and Spanish, numbers in your language, and your theme's colors in light and dark.
+- **Your locale and theme.** English, Arabic, Chinese, Dutch, French, German, Hindi, Hungarian, Italian, Japanese, Portuguese and Spanish, numbers in your language, and your theme's colors in light and dark.
 
 ## Install
 

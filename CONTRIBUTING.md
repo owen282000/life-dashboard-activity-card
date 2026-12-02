@@ -18,7 +18,7 @@ node test/render.mjs /tmp/activity-card
 - One file, no dependencies, no build step.
 - Every value that comes from a sensor is set as text or escaped.
 - A sensor that is missing, unavailable or malformed says so in its ring, never a broken card.
-- Every string in all eleven languages; the tests fail when one is missing.
+- Every string in all twelve languages; the tests fail when one is missing.
 - Identity is never color alone: every ring has its name, a reached goal says so in words, and the bars sit against the goal line.
 - Sample data only in fixtures and screenshots, no real health data.
 
